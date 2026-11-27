@@ -1,7 +1,7 @@
 {
   "corte": "Mes 4",
   "corteSubtitle": "4 meses después del lanzamiento",
-  "plays": 113000,
+  "plays": 117728,
   "amountUsd": 260,
   "checkpoints": [
     { "label": "Mes 1", "active": false },
