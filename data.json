@@ -1,12 +1,12 @@
 {
-  "corte": "Mes 1",
-  "corteSubtitle": "1 mes después del lanzamiento",
+  "corte": "Mes 4",
+  "corteSubtitle": "4 meses después del lanzamiento",
   "plays": 113000,
-  "amountUsd": 152,
+  "amountUsd": 260,
   "checkpoints": [
-    { "label": "Mes 1 · activo", "active": true },
-    { "label": "Mes 4 · próximo corte", "active": false },
-    { "label": "Mes 7", "active": false },
+    { "label": "Mes 1", "active": false },
+    { "label": "Mes 4 · activo", "active": true },
+    { "label": "Mes 7 · próximo corte", "active": false },
     { "label": "Mes 10", "active": false }
   ]
 }
