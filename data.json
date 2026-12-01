@@ -4,8 +4,8 @@
   "plays": 117728,
   "amountUsd": 262,
   "pagos": [
-    { "label": "Mes 1 · primer pago", "montoUsd": 152 },
-    { "label": "Mes 4 · segundo pago", "montoUsd": 110 }
+    { "label": "Mes 1", "montoUsd": 152 },
+    { "label": "Mes 2", "montoUsd": 110 }
   ],
   "checkpoints": [
     { "label": "Mes 1", "active": false },
